@@ -5,7 +5,6 @@
 
 This project is a robust, full-stack conversational AI agent developed using the **LangGraph** framework. It features a modern **Streamlit** interface, thread persistence via database integration, and real-time output streaming for an enhanced user experience. 
 
-*Note: The repository name used in source references is `chatbot-in-langgraph`.*
 
 ## Key Features
 The following advancements were developed to create a high-value conversational agent:
